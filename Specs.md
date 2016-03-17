@@ -3,6 +3,7 @@
 * Se gère au niveau BucketFactory par nom de bucket
 * Définit pour un bucket "source" donné, un bucket "cible" (éventuellement sur un autre cluster)
 
+#Pseudo code
 
     var source;
     var target;
