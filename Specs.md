@@ -2,7 +2,7 @@
 * Permet de gérer un bucket source et un bucket "cible"
 * Se gère au niveau BucketFactory par nom de bucket
 * Définit pour un bucket "source" donné, un bucket "cible" (éventuellement sur un autre cluster)
-===
+
     var source;
     var target;
     func get(key){
