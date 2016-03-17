@@ -4,7 +4,6 @@
 * Définit pour un bucket "source" donné, un bucket "cible" (éventuellement sur un autre cluster)
 
 
-
     var source;
     var target;
     func get(key){
@@ -28,7 +27,3 @@
         target.counter(key,value).whenFailed(target.counter(key,value,source.get(key))); // économise un get sur le source par défaut
     }
 
-
-
-
-`
